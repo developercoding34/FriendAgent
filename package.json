@@ -1,0 +1,31 @@
+{
+  "name": "friend-agent",
+  "version": "1.0.0",
+  "description": "Persistent Memory Friend Agent — CLI conversational AI with long-term memory",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "test": "cross-env NODE_OPTIONS=--no-experimental-strip-types vitest run",
+    "test:watch": "cross-env NODE_OPTIONS=--no-experimental-strip-types vitest",
+    "test:coverage": "cross-env NODE_OPTIONS=--no-experimental-strip-types vitest run --coverage",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@agentdb/sdk": "^1.0.0",
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@vitest/coverage-v8": "^4.0.18",
+    "cross-env": "^10.1.0",
+    "typescript": "^5.0.0",
+    "vitest": "^4.0.18"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
